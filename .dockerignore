@@ -1,0 +1,15 @@
+# Exclude local dependencies and build output
+node_modules
+.next
+
+# Ignore git metadata and logs
+.git
+.gitignore
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files that should be provided at runtime
+.env
+.env.local
+.env.development
